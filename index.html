@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shmulik Shnoll — 52Frames Photography Portfolio</title>
+  <meta name="description" content="Personal 52Frames weekly photography portfolio of Shmulik Shnoll from Ganey Tikva, Israel — 155 published frames, 156 unbroken consecutive weeks (2024–2026), and 2 Committee Picks.">
+  <meta name="author" content="Shmulik Shnoll">
+  <meta name="theme-color" content="#F7F5F0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
+
+  <!-- Open Graph / Social Sharing Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shmulik Shnoll — 52Frames">
+  <meta property="og:title" content="Shmulik Shnoll — 52Frames Photography Portfolio">
+  <meta property="og:description" content="155 published weekly frames · 156 consecutive weeks (2024–2026) · 2 Committee Picks · Ganey Tikva, Israel.">
+  <meta property="og:url" content="https://shmulik.github.io/52Frames/">
+  <meta property="og:image" content="https://shmulik.github.io/52Frames/assets/photos/2026-week-11.jpg">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="The platform mosaic — Committee Pick photograph by Shmulik Shnoll">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="he_IL">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shmulik Shnoll — 52Frames Photography Portfolio">
+  <meta name="twitter:description" content="155 published weekly frames · 156 consecutive weeks (2024–2026) · 2 Committee Picks.">
+  <meta name="twitter:image" content="https://shmulik.github.io/52Frames/assets/photos/2026-week-11.jpg">
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171614'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%23E09A48' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23F4F1EA'/%3E%3C/svg%3E">
+
+  <!-- Fonts: Editorial Serif + Clean Sans + Tabular Mono + Hebrew Pairings -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400&family=Frank+Ruhl+Libre:wght@400;500;700&family=Heebo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Prevent theme / language flash before first paint -->
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var urlLang = params.get('lang');
+        var savedLang = localStorage.getItem('shmulik52_lang');
+        var lang = (urlLang === 'he' || urlLang === 'en') ? urlLang : (savedLang === 'he' ? 'he' : 'en');
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === 'he' ? 'rtl' : 'ltr';
+
+        var savedTheme = localStorage.getItem('shmulik52_theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = (savedTheme === 'light' || savedTheme === 'dark') ? savedTheme : (prefersDark ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to content</a>
+
+  <!-- Sticky Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner container">
+      <a href="#top" class="brand-link" id="navbar-brand" aria-label="Shmulik Shnoll — Back to top">
+        <span class="brand-aperture" aria-hidden="true"></span>
+        <span class="brand-name" data-i18n="brandName">Shmulik Shnoll</span>
+        <span class="brand-tag" aria-hidden="true">52F</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary navigation">
+        <a href="#chapters" class="nav-link" data-i18n="navChapters">Chapters</a>
+        <a href="#streak" class="nav-link" data-i18n="navStreak">Streak</a>
+        <a href="#podium" class="nav-link" data-i18n="navPodium">Podium</a>
+        <a href="#journey" class="nav-link" data-i18n="navJourney">The Journey</a>
+        <a href="#archive" class="nav-link" data-i18n="navArchive">Archive</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="lang-toggle" class="icon-btn lang-btn" aria-label="Switch language">
+          <span id="lang-toggle-label">עברית</span>
+        </button>
+
+        <button type="button" id="share-btn" class="icon-btn" aria-label="Share portfolio link" data-i18n-aria="shareAria">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+          </svg>
+          <span class="btn-label" data-i18n="shareLabel">Share</span>
+        </button>
+
+        <button type="button" id="theme-toggle" class="icon-btn theme-btn" aria-label="Toggle color theme" data-i18n-aria="themeAria">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile horizontal quick-nav bar (prevents any overlap on small screens) -->
+    <nav class="mobile-nav" aria-label="Section navigation">
+      <div class="mobile-nav-inner">
+        <a href="#chapters" class="mobile-nav-link" data-i18n="navChapters">Chapters</a>
+        <a href="#streak" class="mobile-nav-link" data-i18n="navStreak">Streak</a>
+        <a href="#podium" class="mobile-nav-link" data-i18n="navPodium">Podium</a>
+        <a href="#journey" class="mobile-nav-link" data-i18n="navJourney">The Journey</a>
+        <a href="#archive" class="mobile-nav-link" data-i18n="navArchive">Archive</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-name" id="hero-name" data-i18n="heroName">Shmulik Shnoll</h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">52Frames Weekly Photography Project · Three Unbroken Years</p>
+          <p class="hero-meta">
+            <span class="meta-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span data-i18n="location">Ganey Tikva, Israel</span>
+            </span>
+            <span class="meta-dot" aria-hidden="true">·</span>
+            <span class="meta-item" data-i18n="memberSince">Framer since 2024</span>
+          </p>
+
+          <!-- Animated Submissions Counter & Streak Progress -->
+          <div class="hero-progress-card">
+            <div class="progress-top">
+              <div class="counter-block">
+                <span class="counter-number" id="hero-counter">0</span>
+                <span class="counter-unit" data-i18n="heroCounterUnit">published frames</span>
+              </div>
+              <div class="streak-fraction" id="hero-streak-fraction">
+                <span class="mono bidi-ltr" dir="ltr">156 / 156</span>
+                <span class="streak-fraction-label" data-i18n="unbrokenWeeks">unbroken weeks</span>
+              </div>
+            </div>
+
+            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="156" aria-valuenow="155" id="hero-progressbar">
+              <div class="progress-fill" id="hero-progress-fill"></div>
+              <div class="progress-pending" id="hero-progress-pending" title="2026 Week 52 submitted, awaiting publication"></div>
+            </div>
+
+            <p class="progress-note" data-i18n="pendingWeekNote">
+              Week 52 of 2026 (“Combine 3 Challenges”) is submitted and awaiting album publication — completing 3 full years without missing a single week.
+            </p>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="hero-actions">
+            <a href="https://52frames.com/photographer/31458" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="cta-52frames">
+              <span data-i18n="btn52Frames">52Frames Profile</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+            <a href="https://instagram.com/shmuliks" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="cta-instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span data-i18n="btnInstagram">Instagram</span>
+            </a>
+            <a href="https://www.facebook.com/shmulik.shnoll" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="cta-facebook">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+              <span data-i18n="btnFacebook">Facebook</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Featured Frames Gallery -->
+        <div class="hero-showcase" id="hero-showcase" aria-label="Featured photographs">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats, Profile Badges & Gear Strip -->
+    <section class="overview-section" id="overview" aria-labelledby="overview-heading">
+      <div class="container">
+        <h2 class="sr-only" id="overview-heading" data-i18n="overviewHeading">Portfolio Overview</h2>
+
+        <div class="stats-grid" id="stats-grid">
+          <!-- Populated by app.js -->
+        </div>
+
+        <div class="credentials-strip">
+          <div class="credentials-block">
+            <span class="strip-label" data-i18n="badgesLabel">52Frames Badges</span>
+            <div class="badges-row" id="badges-row">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+
+          <div class="credentials-divider" aria-hidden="true"></div>
+
+          <div class="credentials-block">
+            <span class="strip-label" data-i18n="gearLabel">Cameras &amp; Editing</span>
+            <div class="gear-row" id="gear-row">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Year-by-Year Chapters -->
+    <section class="section" id="chapters" aria-labelledby="chapters-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="chaptersKicker">2024 – 2026</span>
+          <h2 class="section-title" id="chapters-heading" data-i18n="chaptersTitle">Year-by-Year Chapters</h2>
+          <p class="section-lead" data-i18n="chaptersLead">Each year of the challenge in numbers, anchored by its standout frame.</p>
+        </div>
+
+        <div class="chapters-grid" id="chapters-grid">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Unbroken Streak Grid -->
+    <section class="section section-tinted" id="streak" aria-labelledby="streak-heading">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-kicker" data-i18n="streakKicker">156 Consecutive Weeks</span>
+            <h2 class="section-title" id="streak-heading" data-i18n="streakTitle">Unbroken Streak Grid</h2>
+            <p class="section-lead" data-i18n="streakLead">Every single week at a glance. Click any frame to jump directly to it in The Journey.</p>
+          </div>
+
+          <div class="segmented-control" role="group" aria-label="Streak grid view mode">
+            <button type="button" class="seg-btn is-active" id="streak-mode-thumbs" data-mode="thumbs" aria-pressed="true" data-i18n="streakModeThumbs">Thumbnails</button>
+            <button type="button" class="seg-btn" id="streak-mode-numbers" data-mode="numbers" aria-pressed="false" data-i18n="streakModeNumbers">Week numbers</button>
+          </div>
+        </div>
+
+        <div class="streak-years" id="streak-grid">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Most Talked About Podium -->
+    <section class="section" id="podium" aria-labelledby="podium-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="podiumKicker">Community Conversations</span>
+          <h2 class="section-title" id="podium-heading" data-i18n="podiumTitle">Most Talked About</h2>
+          <p class="section-lead" data-i18n="podiumLead">The three frames that sparked the most comments and discussion on 52Frames.</p>
+        </div>
+
+        <div class="podium-stage" id="podium-stage">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- The Journey: Interactive Chronological Viewer -->
+    <section class="section section-tinted" id="journey" aria-labelledby="journey-heading">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-kicker" data-i18n="journeyKicker">Frame by Frame</span>
+            <h2 class="section-title" id="journey-heading" data-i18n="journeyTitle">The Journey</h2>
+            <p class="section-lead" data-i18n="journeyLead">Step through the full chronological arc from Week 1 of 2024 to the latest frame.</p>
+          </div>
+          <div class="journey-year-jumps" id="journey-year-jumps" aria-label="Jump to year">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+
+        <div class="journey-viewer" id="journey-viewer">
+          <div class="journey-stage">
+            <button type="button" class="journey-photo-btn" id="journey-photo-btn" aria-label="Open current photograph in fullscreen lightbox">
+              <img id="journey-img" src="assets/photos/2024-week-01.jpg" alt="" decoding="async">
+              <span class="zoom-hint" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <polyline points="9 21 3 21 3 15"></polyline>
+                  <line x1="21" y1="3" x2="14" y2="10"></line>
+                  <line x1="3" y1="21" x2="10" y2="14"></line>
+                </svg>
+                <span data-i18n="zoomLabel">Zoom</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="journey-details">
+            <div class="journey-meta-top">
+              <span class="frame-pill mono" id="journey-week-badge">2024 · W01</span>
+              <span class="committee-pill" id="journey-committee-badge" hidden>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+                <span data-i18n="committeePick">Committee Pick</span>
+              </span>
+              <span class="journey-counter mono bidi-ltr" id="journey-counter" dir="ltr">1 / 155</span>
+            </div>
+
+            <h3 class="journey-photo-title bidi-text" id="journey-title" dir="auto"></h3>
+            <p class="journey-challenge" id="journey-challenge"></p>
+
+            <div class="journey-stats" id="journey-stats">
+              <!-- Populated by app.js -->
+            </div>
+
+            <div class="journey-controls">
+              <button type="button" class="btn btn-secondary btn-icon" id="journey-prev" aria-label="Previous frame">
+                <svg class="dir-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+                <span data-i18n="prevLabel">Prev</span>
+              </button>
+
+              <button type="button" class="btn btn-primary btn-icon" id="journey-play" aria-pressed="false" aria-label="Play">
+                <svg class="icon-play" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <polygon points="6 4 20 12 6 20 6 4"></polygon>
+                </svg>
+                <svg class="icon-pause" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <rect x="6" y="4" width="4" height="16"></rect>
+                  <rect x="14" y="4" width="4" height="16"></rect>
+                </svg>
+                <span id="journey-play-label" data-i18n="playLabel">Play</span>
+              </button>
+
+              <button type="button" class="btn btn-secondary btn-icon" id="journey-next" aria-label="Next frame">
+                <span data-i18n="nextLabel">Next</span>
+                <svg class="dir-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
+
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" id="journey-52f-link">
+                <span data-i18n="viewOn52F">View on 52Frames</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+
+            <div class="journey-scrubber">
+              <label for="journey-slider" class="sr-only" data-i18n="sliderLabel">Scrub through chronological frames</label>
+              <input type="range" id="journey-slider" min="0" max="154" value="0" step="1">
+              <div class="scrubber-ticks mono" aria-hidden="true">
+                <span dir="ltr">2024 W01</span>
+                <span dir="ltr">2025 W01</span>
+                <span dir="ltr">2026 W01</span>
+                <span dir="ltr">2026 W51</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Archive Explorer -->
+    <section class="section" id="archive" aria-labelledby="archive-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="archiveKicker">Complete Collection</span>
+          <h2 class="section-title" id="archive-heading" data-i18n="archiveTitle">Full Archive Explorer</h2>
+          <p class="section-lead" data-i18n="archiveLead">Search by photo title, weekly challenge, or year — or filter by community favorites.</p>
+        </div>
+
+        <div class="archive-toolbar">
+          <div class="search-box">
+            <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" id="archive-search" autocomplete="off" placeholder="Search title, challenge, or year…" data-i18n-placeholder="searchPlaceholder">
+            <button type="button" id="archive-search-clear" class="search-clear" hidden aria-label="Clear search">×</button>
+          </div>
+
+          <button type="button" id="archive-sort-toggle" class="btn btn-secondary sort-btn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" y1="6" x2="14" y2="6"></line>
+              <line x1="4" y1="12" x2="11" y2="12"></line>
+              <line x1="4" y1="18" x2="8" y2="18"></line>
+              <polyline points="15 15 18 18 21 15"></polyline>
+              <line x1="18" y1="6" x2="18" y2="18"></line>
+            </svg>
+            <span id="archive-sort-label" data-i18n="sortNewest">Newest first</span>
+          </button>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-chips" id="archive-filters" role="group" aria-label="Filter archive">
+            <!-- Populated by app.js -->
+          </div>
+          <p class="archive-count mono" id="archive-count"></p>
+        </div>
+
+        <div class="archive-grid" id="archive-grid">
+          <!-- Populated by app.js -->
+        </div>
+
+        <div class="archive-empty" id="archive-empty" hidden>
+          <p data-i18n="noResults">No frames match your current search or filter.</p>
+          <button type="button" id="archive-reset" class="btn btn-secondary" data-i18n="resetFilters">Reset filters</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand" data-i18n="brandName">Shmulik Shnoll</p>
+        <p class="footer-note" data-i18n="footerNote">52Frames Personal Photography Portfolio · Ganey Tikva, Israel</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://52frames.com/photographer/31458" target="_blank" rel="noopener noreferrer">52Frames</a>
+        <a href="https://instagram.com/shmuliks" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.facebook.com/shmulik.shnoll" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-shell" id="lightbox-shell">
+      <div class="lightbox-topbar">
+        <div class="lightbox-position mono bidi-ltr" id="lightbox-position" dir="ltr">1 / 155</div>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close lightbox">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox-stage" id="lightbox-stage">
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous photograph">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+
+        <figure class="lightbox-figure">
+          <img id="lightbox-img" alt="">
+        </figure>
+
+        <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next photograph">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox-caption">
+        <div class="lightbox-caption-main">
+          <div class="lightbox-badges">
+            <span class="frame-pill mono" id="lightbox-week"></span>
+            <span class="committee-pill" id="lightbox-committee" hidden>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+              <span data-i18n="committeePick">Committee Pick</span>
+            </span>
+          </div>
+          <h3 class="lightbox-title" id="lightbox-title" dir="auto"></h3>
+          <p class="lightbox-challenge" id="lightbox-challenge"></p>
+        </div>
+
+        <div class="lightbox-caption-side">
+          <div class="lightbox-stats" id="lightbox-stats"></div>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="lightbox-52f-link">
+            <span data-i18n="viewOn52F">View on 52Frames</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Automatic New-Version Notification Banner -->
+  <div class="update-banner" id="update-banner" role="status" aria-live="polite" hidden>
+    <span class="update-dot" aria-hidden="true"></span>
+    <span class="update-text" data-i18n="updateAvailable">A new version of this page is available</span>
+    <button type="button" class="btn btn-primary btn-xs" id="update-refresh-btn" data-i18n="refreshLabel">Refresh</button>
+    <button type="button" class="update-dismiss" id="update-dismiss-btn" aria-label="Dismiss notification">×</button>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
