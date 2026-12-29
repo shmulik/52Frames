@@ -1,7 +1,7 @@
 // Auto-generated from 52Frames public API (photographer 31458) with captions & EXIF
-window.APP_VERSION = '2026.12.29.1';
+window.APP_VERSION = '2026.12.29.2';
 window.PORTFOLIO_DATA = {
-  "version": "2026.12.29.1",
+  "version": "2026.12.29.2",
   "photographer": {
     "id": 31458,
     "nameEn": "Shmulik Shnoll",

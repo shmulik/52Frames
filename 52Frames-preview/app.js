@@ -3,7 +3,7 @@
 
   const DATA = window.PORTFOLIO_DATA;
   const META = window.PORTFOLIO_META;
-  const APP_VERSION = window.APP_VERSION || (DATA && DATA.version) || '2026.12.29.1';
+  const APP_VERSION = window.APP_VERSION || (DATA && DATA.version) || '2026.12.29.2';
   if (!DATA || !Array.isArray(DATA.photos)) return;
 
   const PHOTOGRAPHER = DATA.photographer;
@@ -1311,20 +1311,40 @@
     drawQrMatrix(ctx, OFFICIAL_URL, 0, 0, canvas.width, '#171614', '#FFFFFF', 2);
   }
 
+  function downloadCanvasPng(canvas, filename, toastMsg) {
+    function trigger(href, isBlob) {
+      const a = document.createElement('a');
+      a.download = filename;
+      a.href = href;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      if (isBlob) {
+        setTimeout(() => URL.revokeObjectURL(href), 15000);
+      }
+      showToast(toastMsg);
+    }
+
+    if (canvas.toBlob) {
+      canvas.toBlob((blob) => {
+        if (!blob) {
+          trigger(canvas.toDataURL('image/png'), false);
+          return;
+        }
+        trigger(URL.createObjectURL(blob), true);
+      }, 'image/png');
+    } else {
+      trigger(canvas.toDataURL('image/png'), false);
+    }
+  }
+
   function downloadPrintQr1024() {
     const off = document.createElement('canvas');
     off.width = 1024;
     off.height = 1024;
     const ctx = off.getContext('2d');
     drawQrMatrix(ctx, OFFICIAL_URL, 0, 0, 1024, '#111110', '#FFFFFF', 4);
-
-    const a = document.createElement('a');
-    a.download = 'shmulik-shnoll-52frames-qr-1024.png';
-    a.href = off.toDataURL('image/png');
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-    showToast(t('qrDownloaded'));
+    downloadCanvasPng(off, 'shmulik-shnoll-52frames-qr-1024.png', t('qrDownloaded'));
   }
 
   function renderCardPicker() {
@@ -1505,13 +1525,11 @@
     const canvas = document.getElementById('share-card-canvas');
     const p = CARD_CHOICES[state.cardChoiceIndex];
     if (!canvas || !p) return;
-    const a = document.createElement('a');
-    a.download = `shmulik-shnoll-52frames-${p.year}-w${String(p.week).padStart(2, '0')}.png`;
-    a.href = canvas.toDataURL('image/png');
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-    showToast(t('cardDownloaded'));
+    downloadCanvasPng(
+      canvas,
+      `shmulik-shnoll-52frames-${p.year}-w${String(p.week).padStart(2, '0')}.png`,
+      t('cardDownloaded')
+    );
   }
 
   // ========================================================================
